@@ -45,13 +45,10 @@ I build hands-on homelabs to learn how real company IT works: **Windows Server a
 | 🎫 **[IT Helpdesk Ticketing Lab](https://github.com/erfannayeb/IT-Helpdesk-Ticketing-Lab)** | Jira Service Management portal, ITIL ticket lifecycle, SLAs, documented incidents and service requests |
 | 🛡️ **[SIEM Homelab with Wazuh](https://github.com/erfannayeb/Homelab-SIEM-Wazuh)** | Wazuh SIEM, simulated attacks from Kali, detection and triage mapped to MITRE ATT&CK |
 
-### 🌱 Currently learning
-- Cisco networking hands-on: VLANs, trunks, STP, EtherChannel, OSPF, HSRP, ACLs, NAT (CCNA level, Packet Tracer labs)
-- Building a multi-site enterprise network lab, documented in NetBox
-
 ### 🎓 Certifications
 - ISC2 Certified in Cybersecurity (CC)
 - Google Cybersecurity Professional Certificate
+- Cisco CCNA (Self Study)
 
 ### 🗣️ Languages
 Persian (native) · English (C1) · German (B1, working towards B2)
