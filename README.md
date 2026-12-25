@@ -49,6 +49,7 @@ I build hands-on homelabs to learn how real company IT works: **Windows Server a
 - ISC2 Certified in Cybersecurity (CC)
 - Google Cybersecurity Professional Certificate
 - Cisco CCNA (Self Study)
+- Machine Learning, Andrew Ng (Coursera)
 
 ### 🗣️ Languages
 Persian (native) · English (C1) · German (B1, working towards B2)
